@@ -12,10 +12,10 @@ adb reboot edl
 
 Descripción archivos
 
-Imagen funcional final (release)
+-Imagen funcional final (release)
 lk2nd-pop4.img
 
-Imagen original y el loader
+-Imagen original y el loader
 lk2nd-msm8909.img
 msm8909_prog_emmc_firehose.mbn
 
